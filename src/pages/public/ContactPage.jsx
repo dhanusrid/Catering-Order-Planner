@@ -224,6 +224,7 @@ const ContactPage = () => {
                     label="Preferred Event Date"
                     name="eventDate"
                     type="date"
+                    min={new Date().toISOString().split("T")[0]}
                     value={formData.eventDate}
                     onChange={handleChange}
                   />
