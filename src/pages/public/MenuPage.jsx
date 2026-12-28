@@ -221,6 +221,9 @@ const MenuPage = () => {
                   <p className="mt-1 text-xs text-gray-400">
                     Choose dishes from the menu and click Add to Cart to calculate your order.
                   </p>
+                  <Button variant="outline" size="sm" className="mt-4" onClick={() => handleCategoryChange("Starters")}>
+                    Browse Starters
+                  </Button>
                 </div>
               ) : (
                 <>
