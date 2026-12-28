@@ -29,7 +29,7 @@ const RegisterPage = () => {
 
   const validate = () => {
     const next = {};
-    if (!formData.name.trim()) next.name = 'Full name is required';
+    if (formData.name.trim().length < 2) next.name = 'Full name must be at least 2 characters';
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
       next.email = 'Valid email address is required';
     }
