@@ -125,7 +125,7 @@ const MenuPage = () => {
 
           <div className="flex items-center justify-between border-t border-cream-100 pt-2.5 text-xs text-gray-500">
             <span>
-              Showing <strong className="text-forest-800">{filteredFoods.length}</strong>{' '}
+              Showing <strong className="text-forest-800">{filteredFoods.length}</strong> ({foods.filter((f) => f.isVeg).length} Veg){' '}
               {filteredFoods.length === 1 ? 'dish' : 'dishes'}
               {selectedCategory !== 'All Foods' ? ` in ${selectedCategory}` : ''}
             </span>
