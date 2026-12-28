@@ -48,12 +48,20 @@ const DashboardPage = () => {
             Real-time overview of catering orders, revenue, upcoming events, and culinary demand.
           </p>
         </div>
-        <Link to="/dashboard/create-order">
+        <div className="flex items-center gap-2.5">
+          <Link to="/dashboard/foods">
+            <Button variant="outline">
+              <Utensils className="h-4 w-4" />
+              Manage Menu
+            </Button>
+          </Link>
+          <Link to="/dashboard/create-order">
           <Button variant="accent">
             <PlusCircle className="h-4 w-4" />
             New Catering Order
           </Button>
         </Link>
+        </div>
       </div>
 
       {/* Key Statistics */}
