@@ -15,6 +15,7 @@ const ContactPage = () => {
     eventType: 'Corporate',
     eventDate: '',
     guestCount: '50',
+    eventTime: '12:00 PM (Lunch)',
     message: prefilledDish ? `Interested in catering including: ${prefilledDish}` : '',
   });
   const [errors, setErrors] = useState({});
@@ -227,6 +228,20 @@ const ContactPage = () => {
                     value={formData.eventDate}
                     onChange={handleChange}
                   />
+                  <div>
+                    <label className="mb-1.5 block text-sm font-medium text-gray-700">Preferred Service Time</label>
+                    <select
+                      name="eventTime"
+                      value={formData.eventTime}
+                      onChange={handleChange}
+                      className="w-full rounded-xl border border-cream-300 bg-white px-4 py-2.5 text-sm text-gray-900 focus:border-forest-700 focus:outline-none"
+                    >
+                      <option value="08:30 AM (Breakfast)">08:30 AM (Breakfast)</option>
+                      <option value="12:00 PM (Lunch)">12:00 PM (Lunch)</option>
+                      <option value="04:30 PM (Evening Snacks)">04:30 PM (Evening Snacks)</option>
+                      <option value="07:30 PM (Dinner Banquet)">07:30 PM (Dinner Banquet)</option>
+                    </select>
+                  </div>
                   <Input
                     label="Estimated Guest Count"
                     name="guestCount"
