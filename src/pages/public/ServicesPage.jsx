@@ -94,6 +94,8 @@ const ServicesPage = () => {
                 <img
                   src={service.image}
                   alt={service.title}
+                  loading="lazy"
+                  decoding="async"
                   className="h-72 w-full object-cover sm:h-80"
                 />
               </div>
