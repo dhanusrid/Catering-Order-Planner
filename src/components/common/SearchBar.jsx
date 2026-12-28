@@ -9,6 +9,7 @@ const SearchBar = ({ value, onChange, placeholder = 'Search...', className = '' 
         type="text"
         value={value}
         onChange={(e) => onChange(e.target.value)}
+        onKeyDown={(e) => { if (e.key === "Escape" && value) onChange(""); }}
         placeholder={placeholder}
         className="w-full rounded-xl border border-cream-300 bg-white py-2.5 pl-10 pr-9 text-sm text-gray-800 placeholder-gray-400 transition focus:border-forest-700 focus:outline-none focus:ring-2 focus:ring-forest-700/15"
       />
