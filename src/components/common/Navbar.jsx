@@ -15,6 +15,12 @@ const NAV_LINKS = [
 
 const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  React.useEffect(() => {
+    const onKey = (e) => { if (e.key === 'Escape') setMobileOpen(false); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
   const { user, isAuthenticated, logout } = useAuth();
   const { cartTotals } = useOrders();
   const navigate = useNavigate();
