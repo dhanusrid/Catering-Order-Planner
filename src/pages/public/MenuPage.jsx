@@ -306,7 +306,7 @@ const MenuPage = () => {
                       <span>Tax (8%)</span>
                       <span>{formatCurrency(cartTotals.tax)}</span>
                     </div>
-                    <div className="flex justify-between border-t border-cream-200 pt-3 font-serif text-xl font-bold text-forest-900">
+                    <div aria-live="polite" className="flex justify-between border-t border-cream-200 pt-3 font-serif text-xl font-bold text-forest-900">
                       <span>Final Amount</span>
                       <span className="text-accent-600">
                         {formatCurrency(cartTotals.totalAmount)}
