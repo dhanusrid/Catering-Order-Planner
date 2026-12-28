@@ -154,7 +154,7 @@ const FoodCard = ({
                 ) : (
                   <>
                     <ShoppingBag className="h-3.5 w-3.5" />
-                    {food.available ? 'Add to Cart' : 'Unavailable'}
+                    {food.available ? (quantity > 1 ? `Add (${formatCurrency(food.pricePerPerson * quantity)})` : 'Add to Cart') : 'Unavailable'}
                   </>
                 )}
               </button>
