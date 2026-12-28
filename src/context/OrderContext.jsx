@@ -80,7 +80,7 @@ export const OrderProvider = ({ children }) => {
   };
 
   const updateCartQuantity = (foodId, quantity) => {
-    const safeQty = Number(quantity) || 0;
+    const safeQty = Math.floor(Number(quantity) || 0);
     if (safeQty <= 0) {
       setCart((prev) => prev.filter((item) => item.id !== foodId));
       return;
