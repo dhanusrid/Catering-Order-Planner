@@ -89,7 +89,7 @@ const HomePage = () => {
               </Link>
             </div>
 
-            <div className="mt-12 grid grid-cols-3 gap-6 border-t border-white/15 pt-8">
+            <div aria-label="Catering track record statistics" className="mt-12 grid grid-cols-3 gap-6 border-t border-white/15 pt-8">
               <div>
                 <p className="font-serif text-2xl font-bold text-amber-300 sm:text-3xl">1,200+</p>
                 <p className="mt-1 text-xs text-cream-200/80">Events Catered</p>

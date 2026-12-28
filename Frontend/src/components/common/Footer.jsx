@@ -64,7 +64,7 @@ const Footer = () => {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-forest-800 pt-8 text-xs text-cream-200/60 sm:flex-row">
           <p>© {new Date().getFullYear()} Catering Order Planner. All rights reserved.</p>
-          <p>Crafted for modern hospitality &amp; event operations.</p>
+          <p>Mon–Sat 8:00 AM – 7:00 PM · Crafted for modern hospitality.</p>
         </div>
       </div>
     </footer>

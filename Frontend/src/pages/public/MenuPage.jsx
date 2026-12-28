@@ -85,7 +85,7 @@ const MenuPage = () => {
             Authentic Veg &amp; Non-Veg Catering Menu
           </span>
           <h1 className="mt-2 font-serif text-4xl font-bold sm:text-5xl">
-            Curated Catering Menu
+            Curated Catering Menu ({foods.length} Dishes)
           </h1>
           <p className="mt-3 max-w-2xl text-sm text-cream-200/85 sm:text-base">
             Explore our complete selection of starters, main courses, biryanis, desserts, and
@@ -103,6 +103,7 @@ const MenuPage = () => {
                 <button
                   key={cat}
                   type="button"
+                  aria-pressed={selectedCategory === cat}
                   onClick={() => handleCategoryChange(cat)}
                   className={`rounded-xl px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
                     selectedCategory === cat
@@ -125,7 +126,11 @@ const MenuPage = () => {
 
           <div className="flex items-center justify-between border-t border-cream-100 pt-2.5 text-xs text-gray-500">
             <span>
-              Showing <strong className="text-forest-800">{filteredFoods.length}</strong>{' '}
+<<<<<< feature/nonveg-menu
+              Showing <strong className="text-forest-800">{filteredFoods.length}</strong> ({foods.filter((f) => !f.isVeg).length} Non-Veg){' '}
+=======
+              Showing <strong className="text-forest-800">{filteredFoods.length}</strong> ({foods.filter((f) => f.isVeg).length} Veg){' '}
+>>>>>> main
               {filteredFoods.length === 1 ? 'dish' : 'dishes'}
               {selectedCategory !== 'All Foods' ? ` in ${selectedCategory}` : ''}
             </span>
@@ -216,6 +221,9 @@ const MenuPage = () => {
                   <p className="mt-1 text-xs text-gray-400">
                     Choose dishes from the menu and click Add to Cart to calculate your order.
                   </p>
+                  <Button variant="outline" size="sm" className="mt-4" onClick={() => handleCategoryChange("Starters")}>
+                    Browse Starters
+                  </Button>
                 </div>
               ) : (
                 <>
@@ -301,7 +309,7 @@ const MenuPage = () => {
                       <span>Tax (8%)</span>
                       <span>{formatCurrency(cartTotals.tax)}</span>
                     </div>
-                    <div className="flex justify-between border-t border-cream-200 pt-3 font-serif text-xl font-bold text-forest-900">
+                    <div aria-live="polite" className="flex justify-between border-t border-cream-200 pt-3 font-serif text-xl font-bold text-forest-900">
                       <span>Final Amount</span>
                       <span className="text-accent-600">
                         {formatCurrency(cartTotals.totalAmount)}
