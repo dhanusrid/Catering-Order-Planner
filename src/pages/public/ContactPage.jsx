@@ -31,6 +31,7 @@ const ContactPage = () => {
     if (!formData.name.trim()) next.name = 'Please enter your full name';
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) next.email = 'Valid email is required';
     if (!formData.phone.trim()) next.phone = 'Phone number is required';
+    if (Number(formData.guestCount) < 10) next.guestCount = 'Minimum catering order is 10 guests';
     if (!formData.message.trim()) next.message = 'Please share a few details about your event';
     setErrors(next);
     return Object.keys(next).length === 0;
