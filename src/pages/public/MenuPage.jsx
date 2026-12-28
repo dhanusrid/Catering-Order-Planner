@@ -103,6 +103,7 @@ const MenuPage = () => {
                 <button
                   key={cat}
                   type="button"
+                  aria-pressed={selectedCategory === cat}
                   onClick={() => handleCategoryChange(cat)}
                   className={`rounded-xl px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
                     selectedCategory === cat
