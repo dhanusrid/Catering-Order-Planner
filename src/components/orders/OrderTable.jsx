@@ -16,7 +16,7 @@ const OrderTable = ({ orders = [], onStatusChange, onView, onDelete, canManage =
 
   return (
     <div className="overflow-hidden rounded-2xl border border-cream-200 bg-white shadow-soft">
-      <div className="overflow-x-auto">
+      <div className="overflow-x-auto scrollbar-thin">
         <table className="w-full text-left text-sm">
           <thead className="border-b border-cream-200 bg-cream-50 text-xs font-semibold uppercase tracking-wider text-gray-500">
             <tr>
