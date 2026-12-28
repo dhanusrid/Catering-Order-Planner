@@ -97,6 +97,19 @@ const FoodCard = ({
           {food.description}
         </p>
 
+        {food.dietary?.length > 0 && (
+          <div className="mt-2.5 flex flex-wrap gap-1">
+            {food.dietary.slice(0, 2).map((tag) => (
+              <span
+                key={tag}
+                className="rounded-md bg-cream-100 px-2 py-0.5 text-[10px] font-medium text-forest-700"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        )}
+
         <div className="mt-4 border-t border-cream-100 pt-3.5">
           {isPublic ? (
             <div className="flex items-center gap-2.5">
