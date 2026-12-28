@@ -72,7 +72,7 @@ const OrderManagementPage = () => {
                   : 'bg-cream-100 text-gray-700 hover:bg-cream-200'
               }`}
             >
-              {s}
+              {s} ({s === "All" ? orders.length : orders.filter((o) => o.status === s).length})
             </button>
           ))}
         </div>
