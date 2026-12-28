@@ -122,6 +122,7 @@ const CustomerPage = () => {
             </button>
           ))}
         </div>
+        <span className="text-xs font-medium text-gray-500">{filteredCustomers.length} clients</span>
         <SearchBar
           value={search}
           onChange={setSearch}
