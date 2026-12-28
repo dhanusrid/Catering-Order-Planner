@@ -85,7 +85,7 @@ const MenuPage = () => {
             Authentic Veg &amp; Non-Veg Catering Menu
           </span>
           <h1 className="mt-2 font-serif text-4xl font-bold sm:text-5xl">
-            Curated Catering Menu
+            Curated Catering Menu ({foods.length} Dishes)
           </h1>
           <p className="mt-3 max-w-2xl text-sm text-cream-200/85 sm:text-base">
             Explore our complete selection of starters, main courses, biryanis, desserts, and
