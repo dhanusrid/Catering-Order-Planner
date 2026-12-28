@@ -138,6 +138,20 @@ const CreateOrderPage = () => {
               />
             </div>
 
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-xs font-medium text-gray-500">Quick guest presets:</span>
+              {[25, 50, 100, 150].map((preset) => (
+                <button
+                  key={preset}
+                  type="button"
+                  onClick={() => setGuestCount(preset)}
+                  className="rounded-lg border border-cream-300 bg-cream-50 px-2.5 py-1 text-xs font-semibold text-forest-800 hover:bg-cream-200"
+                >
+                  {preset} guests
+                </button>
+              ))}
+            </div>
+
             <Input
               label="Venue Address"
               value={venue}
