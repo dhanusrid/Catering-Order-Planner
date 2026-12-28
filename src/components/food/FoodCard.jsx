@@ -103,6 +103,7 @@ const FoodCard = ({
               <div className="flex items-center rounded-xl border border-cream-300 bg-cream-50">
                 <button
                   type="button"
+                  disabled={quantity <= 1}
                   onClick={() => setQuantity((q) => Math.max(1, q - 1))}
                   className="px-2.5 py-2 text-gray-600 transition hover:text-forest-800"
                   aria-label={`Decrease quantity of ${food.name}`}
