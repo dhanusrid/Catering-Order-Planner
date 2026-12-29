@@ -1,0 +1,33 @@
+# Build output
+target/
+build/
+.gradle/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.classpath
+*.project
+.settings/
+
+# Compiled & log files
+*.class
+*.log
+*.jar
+*.war
+
+# Environment & secrets (NEVER commit these)
+.env
+.env.*
+!.env.example
+
+application-local.properties
+application-secret.properties
+application-prod.properties
+
+# OS files
+.DS_Store
+Thumbs.db
