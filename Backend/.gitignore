@@ -1,45 +1,33 @@
-# Compiled output / Maven build directory
+# Build output
 target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+build/
+.gradle/
 
-# Environment & Secret files (NEVER commit real credentials)
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.classpath
+*.project
+.settings/
+
+# Compiled & log files
+*.class
+*.log
+*.jar
+*.war
+
+# Environment & secrets (NEVER commit these)
 .env
 .env.*
 !.env.example
+
 application-local.properties
 application-secret.properties
 application-prod.properties
 
-# Logs
-*.log
-logs/
-
-# IDE & Editor files
-.idea/
-*.iws
-*.iml
-*.ipr
-.vscode/
-.settings/
-.project
-.classpath
-.factorypath
-
-# OS temporary files
+# OS files
 .DS_Store
 Thumbs.db
-Desktop.ini
-*.swp
-*.swo
-*~
-
-# Local credentials & private keys
-*.pem
-*.key
-*.jks
-*.p12
-*.pfx
-*credentials*.json
-*secret*.json
